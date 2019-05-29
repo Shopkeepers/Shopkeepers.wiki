@@ -6,6 +6,6 @@
 
 You are nearly there! You can find the Shopkeepers wiki [here](https://github.com/Shopkeepers/Shopkeepers-Wiki/wiki).
 
-**BukkitDev Page**: http://dev.bukkit.org/bukkit-plugins/shopkeepers/  
+**BukkitDev Page**: https://dev.bukkit.org/projects/shopkeepers/  
 **Issue Tracker**: https://github.com/Shopkeepers/Shopkeepers/issues  
 **Source code**: https://github.com/Shopkeepers/Shopkeepers/  
